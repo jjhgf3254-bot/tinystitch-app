@@ -1,1 +1,0 @@
-# tinystitch-app
